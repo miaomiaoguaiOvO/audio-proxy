@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-merged_res-33:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-merged_res-33:\\drawable_audio_level_bar.xml.flat",
+        "source": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-main-35:\\drawable\\audio_level_bar.xml"
+    },
+    {
+        "merged": "com.audioproxy.client.app-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "com.audioproxy.client.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-merged_res-33:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-main-35:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-merged_res-33:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-main-35:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-merged_res-33:\\drawable_dot_green.xml.flat",
+        "source": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-main-35:\\drawable\\dot_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-merged_res-33:\\drawable_status_bg.xml.flat",
+        "source": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-main-35:\\drawable\\status_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-merged_res-33:\\drawable_dot_red.xml.flat",
+        "source": "C:\\Users\\admin\\.gradle\\daemon\\8.5\\com.audioproxy.client.app-main-35:\\drawable\\dot_red.xml"
+    }
+]

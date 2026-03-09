@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_blue">#FF6C8EEF</color>
+    <color name="accent_green">#FF4CAF50</color>
+    <color name="accent_red">#FFE57373</color>
+    <color name="accent_yellow">#FFFFEB3B</color>
+    <color name="background_dark">#FF121212</color>
+    <color name="hint_color">#FFBDBDBD</color>
+    <color name="input_background">#FF2D2D3D</color>
+    <color name="surface_dark">#FF1E1E2E</color>
+    <color name="text_primary">#FFE0E0E0</color>
+    <color name="text_secondary">#FF9E9E9E</color>
+    <string name="app_name">Audio Proxy</string>
+    <style name="Theme.AudioProxy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryVariant">@color/accent_blue</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+    </style>
+</resources>
